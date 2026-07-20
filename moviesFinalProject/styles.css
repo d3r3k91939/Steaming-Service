@@ -1,0 +1,143 @@
+@import url('https://fonts.googleapis.com/css2?family=Baskervville+SC&family=Bitter:ital,wght@0,100..900;1,100..900&family=Caveat:wght@400..700&family=Chelsea+Market&family=Gravitas+One&family=Iceberg&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Lobster&family=Manufacturing+Consent&family=Monoton&family=Orbitron:wght@400..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Quantico:ital,wght@0,400;0,700;1,400;1,700&family=Roboto:ital,wght@0,100..900;1,100..900&family=Rouge+Script&display=swap');
+
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #242424;
+}
+.container {
+    padding: 0 24px;
+}
+
+.row {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+p, h1, h3 {
+    color: white;
+}
+
+.dc__movies {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+/*
+
+NAVAGATION
+
+
+*/
+
+nav {
+    padding: 24px;
+}
+
+.nav__links {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    list-style-type: none;
+}
+
+.nav__link {
+    position: relative;
+    text-decoration: none;
+    font-size: 32px;
+    color: white;
+}
+.nav__link:after {
+    content: "";
+    position: absolute;
+    top: 40px;
+    left: 0;
+    width: 100%;
+    height: 3px;
+    opacity: 0;
+    background-color: blue;
+    transition: all 300ms ease;
+}
+
+.nav__link:hover:after {
+    opacity: 1;
+}
+
+
+
+/*
+
+
+
+MOVIES
+
+
+
+*/
+
+.movie__section {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 50px;
+}
+
+
+
+.movie {
+    width: 30%;
+}
+
+
+.movie__wrapper {
+    width: 300px;
+    position: relative;
+    transition: all 300ms ease;
+}
+
+.movie__wrapper:after  {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    opacity: 0;
+    background-color: #242424;
+}
+
+
+.movie:hover .movie__wrapper:after {
+    opacity: 0.7;
+    
+}
+.movie__img {
+    width: 100%;
+    border-radius: 5px;
+}
+.movie__img:hover {
+    filter: blur(2px);
+    transform: scale(.07);
+}
+
+.movie__title {
+    width: 80%;
+    font-size: 32px;
+    opacity: 0;
+    transition: all 300ms ease;
+}
+
+.movie:hover .movie__title {
+    opacity: 1;
+    transform: translateY(-90px);
+}
+
+.movie__price {
+    font-size: 30px;
+    margin-bottom: 32px;
+}
